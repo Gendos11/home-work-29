@@ -1,0 +1,12 @@
+{
+  "name": "home-work-29",
+  "version": "1.0.0",
+  "description": "Jest practice",
+  "main": "src/functions.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
